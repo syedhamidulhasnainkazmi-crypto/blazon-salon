@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Blazon Salon – Premium Beauty & Grooming Bahria Town Lahore</title>
+  <meta name="description" content="Blazon Salon offers professional hair styling, skincare, and beauty treatments in Bahria Town Lahore. Book your appointment today.">
+  <!-- Tailwind + inter font -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 (free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- lightbox2 for gallery -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet" />
+  <style>
+    * { font-family: 'Inter', system-ui, -apple-system, sans-serif; scroll-behavior: smooth; }
+    body { background: #fcf9f7; } /* soft beige background */
+    .gold { color: #b68b5c; }
+    .bg-gold { background-color: #b68b5c; }
+    .border-gold { border-color: #b68b5c; }
+    .hover-gold:hover { color: #b68b5c; transition: 0.2s; }
+    .btn-gold { background: #b68b5c; color: white; transition: all 0.3s ease; }
+    .btn-gold:hover { background: #9e7649; transform: translateY(-2px); box-shadow: 0 10px 25px -5px rgba(182,139,92,0.4); }
+    .card-hover { transition: 0.25s ease; }
+    .card-hover:hover { transform: translateY(-6px); box-shadow: 0 25px 35px -12px rgba(0,0,0,0.15); }
+    .sticky-nav { backdrop-filter: blur(12px); background: rgba(255,255,255,0.85); border-bottom: 1px solid #f0e4d5; }
+    .floating-btn { box-shadow: 0 8px 20px rgba(0,0,0,0.15); transition: 0.2s; }
+    .floating-btn:hover { transform: scale(1.1); }
+    .input-focus:focus { border-color: #b68b5c; outline: none; ring: 2px solid #e6d5bf; }
+    .price-tag { background: #f5ede4; color: #5e4b3a; font-weight: 500; }
+    .star-gold { color: #e6b450; }
+    .bg-beige-light { background-color: #faf3ed; }
+  </style>
+</head>
+<body class="antialiased text-gray-800">
+
+<!-- Sticky navigation bar -->
+<nav class="sticky top-0 z-40 sticky-nav py-3 px-5 md:px-8 flex justify-between items-center">
+  <span class="text-2xl font-light tracking-wide gold">blazon</span>
+  <div class="flex gap-5 text-sm uppercase tracking-wider text-gray-700">
+    <a href="#about" class="hover-gold">About</a>
+    <a href="#services" class="hover-gold">Services</a>
+    <a href="#gallery" class="hover-gold">Gallery</a>
+    <a href="#book" class="hover-gold">Book</a>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="relative h-[90vh] md:h-[85vh] bg-black flex items-center justify-center">
+  <!-- unsplash background: luxury salon interior (pexels) -->
+  <img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Luxury salon interior" class="absolute inset-0 w-full h-full object-cover opacity-70">
+  <div class="absolute inset-0 bg-black bg-opacity-30"></div>
+  <div class="relative z-10 text-center text-white px-6 max-w-4xl mx-auto">
+    <h1 class="text-4xl md:text-6xl lg:text-7xl font-light tracking-wide leading-tight">Blazon Salon – <br>Professional Beauty & Grooming</h1>
+    <p class="text-lg md:text-2xl text-beige-100 mt-5 font-light max-w-2xl mx-auto">Premium hair styling and beauty services in Bahria Town Lahore.</p>
+    <div class="flex flex-col sm:flex-row gap-5 justify-center mt-10">
+      <a href="#book" class="btn-gold px-10 py-4 text-sm uppercase tracking-widest rounded-sm font-medium">Book Appointment</a>
+      <a href="tel:+923333330423" class="border border-white bg-transparent hover:bg-white hover:text-black px-10 py-4 text-sm uppercase tracking-widest rounded-sm transition">Call Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="py-20 px-5 max-w-6xl mx-auto">
+  <div class="grid md:grid-cols-2 gap-12 items-center">
+    <div>
+      <h2 class="text-4xl font-light gold mb-6">About Blazon Salon</h2>
+      <p class="text-gray-700 text-lg leading-relaxed">Blazon Salon offers professional beauty and grooming services with experienced stylists and modern techniques. The salon focuses on customer satisfaction, high-quality beauty products, and a relaxing environment. Situated in the heart of Bahria Town Lahore, we bring luxury and care to every appointment.</p>
+    </div>
+    <div class="rounded-xl overflow-hidden shadow-2xl">
+      <img src="https://images.pexels.com/photos/5069604/pexels-photo-5069604.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Hairstylist working" class="w-full h-full object-cover" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section id="services" class="bg-beige-light py-20 px-5">
+  <div class="max-w-7xl mx-auto">
+    <h2 class="text-4xl font-light gold text-center mb-14">Our Services</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-5 md:gap-8">
+      <!-- card 1 -->
+      <div class="card-hover bg-white p-6 rounded-xl shadow-sm text-center flex flex-col items-center">
+        <i class="fas fa-cut text-4xl gold mb-3"></i>
+        <h3 class="font-semibold text-lg">Hair Cutting & Styling</h3>
+        <p class="text-sm text-gray-500 mt-1">Precision cut & blowdry</p>
+        <span class="price-tag mt-4 py-1 px-4 rounded-full text-sm">from PKR 1,500</span>
+      </div>
+      <!-- card 2 -->
+      <div class="card-hover bg-white p-6 rounded-xl shadow-sm text-center flex flex-col items-center">
+        <i class="fas fa-paint-brush text-4xl gold mb-3"></i>
+        <h3 class="font-semibold text-lg">Hair Coloring</h3>
+        <p class="text-sm text-gray-500 mt-1">global / highlights / balayage</p>
+        <span class="price-tag mt-4 py-1 px-4 rounded-full text-sm">from PKR 3,500</span>
+      </div>
+      <!-- card 3 -->
+      <div class="card-hover bg-white p-6 rounded-xl shadow-sm text-center flex flex-col items-center">
+        <i class="fas fa-spa text-4xl gold mb-3"></i>
+        <h3 class="font-semibold text-lg">Hair Treatment</h3>
+        <p class="text-sm text-gray-500 mt-1">keratin / spa / smoothing</p>
+        <span class="price-tag mt-4 py-1 px-4 rounded-full text-sm">from PKR 2,500</span>
+      </div>
+      <!-- card 4 -->
+      <div class="card-hover bg-white p-6 rounded-xl shadow-sm text-center flex flex-col items-center">
+        <i class="fas fa-smile text-4xl gold mb-3"></i>
+        <h3 class="font-semibold text-lg">Facial & Skin Care</h3>
+        <p class="text-sm text-gray-500 mt-1">cleanup / anti-aging / glow</p>
+        <span class="price-tag mt-4 py-1 px-4 rounded-full text-sm">from PKR 2,000</span>
+      </div>
+      <!-- card 5 -->
+      <div class="card-hover bg-white p-6 rounded-xl shadow-sm text-center flex flex-col items-center">
+        <i class="fas fa-magic text-4xl gold mb-3"></i>
+        <h3 class="font-semibold text-lg">Makeup Services</h3>
+        <p class="text-sm text-gray-500 mt-1">bridal / party / engagement</p>
+        <span class="price-tag mt-4 py-1 px-4 rounded-full text-sm">from PKR 5,000</span>
+      </div>
+      <!-- card 6 -->
+      <div class="card-hover bg-white p-6 rounded-xl shadow-sm text-center flex flex-col items-center">
+        <i class="fas fa-hand-sparkles text-4xl gold mb-3"></i>
+        <h3 class="font-semibold text-lg">Manicure & Pedicure</h3>
+        <p class="text-sm text-gray-500 mt-1">classic / gel / spa</p>
+        <span class="price-tag mt-4 py-1 px-4 rounded-full text-sm">from PKR 1,800</span>
+      </div>
+      <!-- card 7 -->
+      <div class="card-hover bg-white p-6 rounded-xl shadow-sm text-center flex flex-col items-center">
+        <i class="fas fa-feather-alt text-4xl gold mb-3"></i>
+        <h3 class="font-semibold text-lg">Waxing</h3>
+        <p class="text-sm text-gray-500 mt-1">full body / half leg / arms</p>
+        <span class="price-tag mt-4 py-1 px-4 rounded-full text-sm">from PKR 800</span>
+      </div>
+      <!-- card 8 -->
+      <div class="card-hover bg-white p-6 rounded-xl shadow-sm text-center flex flex-col items-center">
+        <i class="fas fa-eye text-4xl gold mb-3"></i>
+        <h3 class="font-semibold text-lg">Threading</h3>
+        <p class="text-sm text-gray-500 mt-1">eyebrows / upper lips</p>
+        <span class="price-tag mt-4 py-1 px-4 rounded-full text-sm">from PKR 250</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY SECTION -->
+<section id="gallery" class="py-20 px-5 max-w-7xl mx-auto">
+  <h2 class="text-4xl font-light gold text-center mb-12">Moments from Blazon</h2>
+  <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3">
+    <a href="https://images.pexels.com/photos/897270/pexels-photo-897270.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" data-lightbox="salon-gallery" class="overflow-hidden rounded-xl shadow-md aspect-square"><img src="https://images.pexels.com/photos/897270/pexels-photo-897270.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&dpr=2" alt="hair styling" class="w-full h-full object-cover hover:scale-110 transition duration-500" loading="lazy"></a>
+    <a href="https://images.pexels.com/photos/6629938/pexels-photo-6629938.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" data-lightbox="salon-gallery" class="overflow-hidden rounded-xl shadow-md aspect-square"><img src="https://images.pexels.com/photos/6629938/pexels-photo-6629938.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&dpr=2" alt="makeup look" class="w-full h-full object-cover hover:scale-110 transition duration-500" loading="lazy"></a>
+    <a href="https://images.pexels.com/photos/5069532/pexels-photo-5069532.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" data-lightbox="salon-gallery" class="overflow-hidden rounded-xl shadow-md aspect-square"><img src="https://images.pexels.com/photos/5069532/pexels-photo-5069532.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&dpr=2" alt="facial treatment" class="w-full h-full object-cover hover:scale-110 transition duration-500" loading="lazy"></a>
+    <a href="https://images.pexels.com/photos/3993511/pexels-photo-3993511.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" data-lightbox="salon-gallery" class="overflow-hidden rounded-xl shadow-md aspect-square"><img src="https://images.pexels.com/photos/3993511/pexels-photo-3993511.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&dpr=2" alt="manicure" class="w-full h-full object-cover hover:scale-110 transition duration-500" loading="lazy"></a>
+    <a href="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" data-lightbox="salon-gallery" class="overflow-hidden rounded-xl shadow-md aspect-square"><img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&dpr=2" alt="salon interior" class="w-full h-full object-cover hover:scale-110 transition duration-500" loading="lazy"></a>
+  </div>
+</section>
+
+<!-- BOOK APPOINTMENT -->
+<section id="book" class="bg-beige-light py-20 px-5">
+  <div class="max-w-4xl mx-auto bg-white p-8 md:p-12 rounded-2xl shadow-2xl">
+    <h2 class="text-4xl font-light gold mb-8 text-center">Book your appointment</h2>
+    <form id="bookingForm" class="grid grid-cols-1 md:grid-cols-2 gap-6" onsubmit="return handleBooking(event)">
+      <input type="text" placeholder="Your Name" class="input-focus border border-gray-300 p-4 rounded-lg w-full" required>
+      <input type="tel" placeholder="Phone Number" class="input-focus border border-gray-300 p-4 rounded-lg w-full" required>
+      <select class="input-focus border border-gray-300 p-4 rounded-lg w-full">
+        <option>Hair Cutting & Styling</option>
+        <option>Hair Coloring</option>
+        <option>Hair Treatment</option>
+        <option>Facial & Skin Care</option>
+        <option>Makeup Services</option>
+        <option>Manicure & Pedicure</option>
+        <option>Waxing</option>
+        <option>Threading</option>
+      </select>
+      <input type="date" class="input-focus border border-gray-300 p-4 rounded-lg w-full" required>
+      <input type="time" class="input-focus border border-gray-300 p-4 rounded-lg w-full" required>
+      <textarea placeholder="Message (optional)" rows="2" class="input-focus border border-gray-300 p-4 rounded-lg w-full md:col-span-2"></textarea>
+      <div class="md:col-span-2 flex flex-col sm:flex-row gap-4">
+        <button type="submit" class="btn-gold px-8 py-4 rounded-lg text-sm uppercase tracking-wider flex-1">Book via website</button>
+        <a href="https://wa.me/923333330423" target="_blank" class="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-lg text-sm uppercase tracking-wider flex-1 text-center"><i class="fab fa-whatsapp mr-2"></i>WhatsApp booking</a>
+      </div>
+      <p id="confirmMsg" class="md:col-span-2 text-center gold font-semibold hidden">✓ Appointment requested! We'll confirm shortly.</p>
+    </form>
+  </div>
+</section>
+
+<!-- CUSTOMER REVIEWS -->
+<section class="py-20 px-5 max-w-6xl mx-auto">
+  <h2 class="text-4xl font-light gold text-center mb-12">Client love</h2>
+  <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+    <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 card-hover"><div class="star-gold mb-3">★★★★★</div><p class="text-gray-700">"Excellent haircut and very professional staff. Highly recommended."</p><div class="mt-4 font-semibold">— Ahmed Khan</div></div>
+    <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 card-hover"><div class="star-gold mb-3">★★★★★</div><p class="text-gray-700">"The facial service was amazing and the salon is very clean."</p><div class="mt-4 font-semibold">— Sana Malik</div></div>
+    <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 card-hover"><div class="star-gold mb-3">★★★★★</div><p class="text-gray-700">"Great experience! Friendly staff and affordable prices."</p><div class="mt-4 font-semibold">— Usman Ali</div></div>
+    <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 card-hover"><div class="star-gold mb-3">★★★★★</div><p class="text-gray-700">"Best salon in Bahria Town. Loved the hair styling."</p><div class="mt-4 font-semibold">— Hina Raza</div></div>
+  </div>
+</section>
+
+<!-- GOOGLE MAP LOCATION -->
+<section class="px-5 pb-10 max-w-6xl mx-auto">
+  <h2 class="text-4xl font-light gold text-center mb-8">Visit our salon</h2>
+  <div class="rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3402.566509233822!2d74.36017031555542!3d31.50056788137081!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3919041d4b1b4b9b%3A0x2b0b8e3f8b9f9b9b!2sBahria%20Town%20Lahore!5e0!3m2!1sen!2s!4v1620000000000" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+  <p class="text-center mt-4 text-gray-600">1st Floor, 5B, Sector C Commercial Area, Sector C Bahria Town, Lahore</p>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="bg-black text-white py-16 px-5">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="text-3xl font-light gold mb-6">Let's connect</h2>
+    <p class="text-lg"><i class="fas fa-phone-alt gold mr-2"></i> +92 333 3330423</p>
+    <p class="text-lg mt-2 max-w-xl mx-auto">📍 1st Floor, 5B, Sector C Commercial Area, Sector C Bahria Town, Lahore, 53720</p>
+    <div class="flex flex-wrap gap-4 justify-center mt-8">
+      <a href="tel:+923333330423" class="bg-white text-black hover:bg-gold hover:text-white px-6 py-3 rounded-full transition flex items-center gap-2"><i class="fas fa-phone-alt"></i> Call Now</a>
+      <a href="https://wa.me/923333330423" class="bg-white text-black hover:bg-gold hover:text-white px-6 py-3 rounded-full transition flex items-center gap-2"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+      <a href="https://maps.google.com/?q=Blazon+Salon+Bahria+Town+Lahore" target="_blank" class="bg-white text-black hover:bg-gold hover:text-white px-6 py-3 rounded-full transition flex items-center gap-2"><i class="fas fa-map-marked-alt"></i> Get Directions</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-gray-900 text-gray-300 py-12 px-5 text-sm">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-8">
+    <div>
+      <span class="text-3xl gold font-light">blazon</span>
+      <p class="mt-3 text-xs opacity-80">Professional beauty & grooming, Bahria Town Lahore.</p>
+    </div>
+    <div>
+      <h4 class="text-white uppercase tracking-wider text-sm mb-3">Quick links</h4>
+      <ul class="space-y-2"><li><a href="#about" class="hover-gold">About</a></li><li><a href="#services" class="hover-gold">Services</a></li><li><a href="#gallery" class="hover-gold">Gallery</a></li><li><a href="#book" class="hover-gold">Book</a></li></ul>
+    </div>
+    <div>
+      <h4 class="text-white uppercase tracking-wider text-sm mb-3">Services</h4>
+      <ul class="space-y-1"><li>Hair Cutting</li><li>Coloring</li><li>Facial</li><li>Makeup</li><li>Manicure</li></ul>
+    </div>
+    <div>
+      <h4 class="text-white uppercase tracking-wider text-sm mb-3">Connect</h4>
+      <p>📞 +92 333 3330423</p>
+      <p class="my-2">📍 1st Floor, 5B, Sector C, Bahria Town Lahore</p>
+      <div class="flex gap-4 text-xl mt-4">
+        <a href="#" class="hover-gold"><i class="fab fa-facebook"></i></a>
+        <a href="#" class="hover-gold"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="hover-gold"><i class="fab fa-tiktok"></i></a>
+      </div>
+      <p class="mt-4 text-xs"><a href="https://maps.app.goo.gl/MJJKuw3oWojmNaQK7" target="_blank" class="underline">Google Business</a></p>
+    </div>
+  </div>
+  <div class="border-t border-gray-800 mt-10 pt-6 text-center text-xs opacity-70">© 2025 Blazon Salon — luxury in every detail</div>
+</footer>
+
+<!-- Floating buttons -->
+<div class="fixed bottom-6 right-6 flex flex-col gap-4 z-50">
+  <a href="tel:+923333330423" class="floating-btn bg-black text-white w-14 h-14 rounded-full flex items-center justify-center shadow-xl hover:bg-gold"><i class="fas fa-phone-alt text-xl"></i></a>
+  <a href="https://wa.me/923333330423" target="_blank" class="floating-btn bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-xl hover:bg-green-600"><i class="fab fa-whatsapp text-2xl"></i></a>
+</div>
+
+<!-- lightbox & tiny script -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+<script>
+  lightbox.option({ resizeDuration: 200, wrapAround: true, albumLabel: " " });
+  function handleBooking(e) { e.preventDefault(); document.getElementById('confirmMsg').classList.remove('hidden'); setTimeout(()=> document.getElementById('confirmMsg').classList.add('hidden'), 5000); return false; }
+</script>
+
+<!-- JSON-LD structured data (local business) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "Blazon Salon",
+  "image": "https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1st Floor, 5B, Sector C Commercial Area, Sector C Bahria Town",
+    "addressLocality": "Lahore",
+    "postalCode": "53720",
+    "addressCountry": "PK"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 31.5006, "longitude": 74.3602 },
+  "url": "https://blazonsalon.pk",
+  "telephone": "+923333330423",
+  "priceRange": "$$",
+  "openingHours": "Mo-Su 10:00-20:00"
+}
+</script>
+</body>
+</html>
